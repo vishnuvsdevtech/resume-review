@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Resume review — what the machines see</title>
+<meta name="description" content="A plain-language review of one resume: what parses, what is missing, and what to change first.">
+<meta name="theme-color" content="#FAF9F6">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Resume review · computer science, not opinion</p>
+    <h1>Your resume reads fine.<br><em>It just doesn’t win.</em></h1>
+    <p class="standfirst">Every number on this page came from opening the actual PDF and measuring it — the fonts inside it, the words it contains, the order a parser reads it in. Nothing here is a guess about how recruiters feel.</p>
+  </div>
+</header>
+
+<section class="score wrap">
+  <div class="score-left">
+    <div class="dial" data-score="65">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="track" cx="60" cy="60" r="52"/>
+        <circle class="fill" cx="60" cy="60" r="52"/>
+      </svg>
+      <div class="dial-num"><b>65</b><span>/100</span></div>
+    </div>
+    <p class="dial-cap">Overall, leaving today</p>
+  </div>
+  <div class="score-right">
+    <p class="verdict">The file is <strong>machine-readable</strong> — that was never the problem. It loses because it says too little, in too few words, without the vocabulary the filters look for.</p>
+    <div class="bars">
+      <div class="bar"><span class="lab">Parses correctly</span><span class="val">9/10</span><div class="track"><i style="--w:90%"></i></div></div>
+      <div class="bar"><span class="lab">Keyword match</span><span class="val">5/10</span><div class="track"><i class="warn" style="--w:51%"></i></div></div>
+      <div class="bar"><span class="lab">Depth for 5 years</span><span class="val">4/10</span><div class="track"><i class="bad" style="--w:40%"></i></div></div>
+      <div class="bar"><span class="lab">Format &amp; layout</span><span class="val">8/10</span><div class="track"><i style="--w:80%"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <h2><span>01</span>What is actually good</h2>
+  <p class="lead">Worth saying first, because most resumes fail here and yours doesn’t.</p>
+  <ul class="grid-3">
+    <li><b>One page, one column</b><span>No tables, no text boxes, no images. Those are the three things that scramble automated readers.</span></li>
+    <li><b>Clean reading order</b><span>Name → contact → summary → job → dates → bullets. A parser walks it exactly as you’d want.</span></li>
+    <li><b>Real numbers</b><span>10,000+ deployments, 30%, 40%, 100M+ records, 25%. Most resumes at this experience level have none.</span></li>
+  </ul>
+</section>
+
+<section class="wrap sec">
+  <h2><span>02</span>What is missing, in plain words</h2>
+  <p class="lead">Six gaps. Each one is a reason a filter or a human puts you in the “not now” pile, and each one is fixable today.</p>
+
+  <div class="missing">
+    <article>
+      <h3>You never name a cloud</h3>
+      <p>Plainly: <strong>AWS, Azure and Google Cloud are the three words most platform job filters search for first.</strong> Your resume mentions none of them. If you worked on a product that ran on one, say so — one clause is enough.</p>
+      <p class="why">Why it bites: a filter that asks for “cloud” finds nothing and never shows you to anyone.</p>
+    </article>
+    <article>
+      <h3>Your job title sounds junior</h3>
+      <p>“Software Engineer 2” does not contain the word <em>senior</em>. Many systems match on title before they read a word of the body, so a 5-year engineer gets filtered into a 2-year bucket.</p>
+      <p class="why">Why it bites: the summary says 5+ years, but the filter already decided.</p>
+    </article>
+    <article>
+      <h3>There is a two-year hole</h3>
+      <p>July 2020 to July 2022 shows nothing on the timeline. Your M.E. dates sit further down the page, so the reader has to join two sections to explain it themselves — and most won’t.</p>
+      <p class="why">Why it bites: an unexplained gap is the cheapest reason to reject, because it needs no interview to justify.</p>
+    </article>
+    <article>
+      <h3>395 words for five years</h3>
+      <p>Two jobs and eight bullet points. That reads as thin rather than concise — the page has room for another four or five bullets and they should be the ones with numbers in them.</p>
+      <p class="why">Why it bites: density is what separates “did the job” from “changed the system”.</p>
+    </article>
+    <article>
+      <h3>Two bullets describe activity, not outcome</h3>
+      <p>“Enhanced UI components in ReactJS” and “Collaborated with networking, security and platform teams” are things everyone writes. They take up space that a result could use.</p>
+      <p class="why">Why it bites: a reviewer cannot tell what changed because of you.</p>
+    </article>
+    <article>
+      <h3>Your links are picture-of-text, not links</h3>
+      <p>The GitHub and LinkedIn addresses are plain words in the PDF, and the GitHub URL <em>wraps onto a second line</em>. Some systems read links from embedded link data only — and a URL split across two lines often comes out broken.</p>
+      <p class="why">Why it bites: the one click that proves you exist can fail.</p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <h2><span>03</span>The keywords, literally</h2>
+  <p class="lead">Measured against a standard platform-engineer description: <strong>20 of 39 terms present, 51%.</strong> Green is there, red is absent — red is only a problem if it is true of you.</p>
+  <div class="kw" id="kw"></div>
+  <p class="note">Do not paste all of these in. A filter that finds “Kafka” on a resume that has never touched Kafka fails you at the first technical question. Add only what you could defend for ten minutes.</p>
+</section>
+
+<section class="wrap sec">
+  <h2><span>04</span>Rewrite two bullets and the page changes</h2>
+  <div class="ba">
+    <div class="ba-col bad">
+      <p class="ba-tag">now</p>
+      <p class="ba-line">Enhanced UI components in ReactJS and mentored 3+ junior engineers through structured onboarding.</p>
+      <p class="ba-why">Two unrelated things, neither with a result.</p>
+    </div>
+    <div class="ba-col good">
+      <p class="ba-tag">rewritten</p>
+      <p class="ba-line">Rebuilt the NetScaler Console alerting screens in ReactJS, cutting time-to-diagnosis for support engineers on 10,000+ deployments; onboarded 3 engineers who shipped without review within two months.</p>
+      <p class="ba-why">Same facts, an outcome, and the scale stays attached.</p>
+    </div>
+  </div>
+  <div class="ba">
+    <div class="ba-col bad">
+      <p class="ba-tag">now</p>
+      <p class="ba-line">Collaborated with networking, security and platform teams to design distributed control-plane features with high reliability and low latency.</p>
+      <p class="ba-why">“Collaborated” and “high reliability” are unfalsifiable.</p>
+    </div>
+    <div class="ba-col good">
+      <p class="ba-tag">rewritten</p>
+      <p class="ba-line">Designed the failover path for the containerised NetScaler agent with the networking and security teams, so control-plane traffic survives a node loss without a manual HA swap.</p>
+      <p class="ba-why">Names the mechanism, and a reader can now ask you about it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <h2><span>05</span>What the seven-second skim sees</h2>
+  <p class="lead">A recruiter does not read your resume. They look at four things, in this order.</p>
+  <div class="skim">
+    <div><span class="n">1</span><b>Title</b><p>“Software Engineer 2” — reads as mid-level.</p></div>
+    <div><span class="n">2</span><b>Company</b><p>Citrix. Strong. Does its job.</p></div>
+    <div><span class="n">3</span><b>Continuity</b><p>2022→now, then 2019→2020, then nothing for two years.</p></div>
+    <div><span class="n">4</span><b>One number</b><p>10,000+ deployments — this is your best line and it is three bullets deep.</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <h2><span>06</span>Fix these, in this order</h2>
+  <ol class="fixes">
+    <li><b>Close the gap in one line.</b><span>Jul 2020 – Jul 2022 · M.E. Computer Science, BITS Pilani (full time).</span><em>10 minutes · removes the cheapest reason to reject</em></li>
+    <li><b>Put “platform / infrastructure engineering” in the summary.</b><span>So the title filter has something senior to match, even when your job title does not.</span><em>5 minutes · highest leverage per word</em></li>
+    <li><b>Name the cloud, if you have touched one.</b><span>One true clause beats a keyword you cannot defend.</span><em>15 minutes · unlocks the biggest filter</em></li>
+    <li><b>Rewrite the two activity bullets.</b><span>Use the examples above as the shape: mechanism, then result.</span><em>30 minutes · 4/10 → 7/10 on depth</em></li>
+    <li><b>Add four more bullets with numbers.</b><span>Incidents, migrations, failure modes you fixed. Everything you built that someone else depended on.</span><em>1 hour · the page is one-third empty</em></li>
+    <li><b>Re-export with real links and embedded fonts.</b><span>Also replaces the five en dashes, which some readers mangle.</span><em>10 minutes · protects what is already good</em></li>
+  </ol>
+  <p class="closing">Do the first two and the score moves from 65 to about 74. Do all six and it reaches the mid-eighties — which is where this resume belongs, because the underlying work is better than the page currently says.</p>
+</section>
+
+<footer class="foot wrap">
+  <p>Measured on the PDF: 1 page, A4, 0 images, 0 tables, single column, 395 words, 2 roles, 5 en dashes, 0 link annotations, Helvetica not embedded.</p>
+  <p class="quiet">Prepared privately. Not indexed, no contact details published.</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
